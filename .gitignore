@@ -1,0 +1,28 @@
+# Dependencies (reinstall with `npm install`)
+node_modules
+
+# Build output (recreate with `npm run build`)
+dist
+dist-ssr
+*.local
+
+# Vite cache
+.vite
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables (may hold secrets)
+.env
+.env.*
+
+# Editor settings
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# System files (Windows, macOS, OneDrive)
+Thumbs.db
+desktop.ini
+.DS_Store
